@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/CeruleanCode/.github/main/profile/avatar.png" width="88" align="left" alt="CeruleanCode" />
-
 # CeruleanCode
 
 **把每天打开的软件，做到不将就。**
