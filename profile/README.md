@@ -24,7 +24,7 @@
 
 - 发现问题或想改动，欢迎在对应仓库提交 Issue 与 Pull Request。
 - 比起功能请求，我们更在意「这一步为什么卡住了」。
-- 邮箱：githhub@223910.xyz
+- 邮箱：ceruleancode@223910.xyz
 
 ---
 
