@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/CeruleanCode/.github/main/profile/avatar.png" width="88" align="left" alt="CeruleanCode" />
+
 # CeruleanCode
 
 **把每天打开的软件，做到不将就。**
@@ -28,4 +30,4 @@
 
 ---
 
-<sub>© 2026 CeruleanCode · 除特别说明外，项目代码以 GPL-3.0 授权</sub>
+<sub>© 2026 CeruleanCode · 除特别说明外，各项目按其仓库声明的开源许可发布</sub>
