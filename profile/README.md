@@ -13,6 +13,7 @@
 | [**PiliPlus-Next**](https://github.com/CeruleanCode/PiliPlus-Next) | 哔哩哔哩第三方客户端。基于 [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) 的社区分支，新增「精选」竖向滑动推荐流，四端持续适配 | Flutter / Dart | GPL-3.0 |
 | [**dsh-notify**](https://github.com/CeruleanCode/dsh-notify) | DeepSeek Harness 通知插件：应用内 Toast、Windows 原生通知、macOS 通知中心，带通知日志与子代理静音 | JavaScript | MIT |
 | [**dsh-downloader**](https://github.com/CeruleanCode/dsh-downloader) | DeepSeek Harness 下载插件：境外自动走自带代理内核、境内直连，一条订阅即可，无需本机装 Clash | JavaScript | MIT |
+| [**dsh-backup**](https://github.com/CeruleanCode/dsh-backup) | DeepSeek Harness 备份与恢复插件：工作区、对话、附件、设置与记忆数据一键打包为 ZIP，恢复前预检，带零依赖救援控制台 | JavaScript | MIT |
 | [**microsoft-rewards-docker**](https://github.com/CeruleanCode/microsoft-rewards-docker) | 容器里跑的微软积分自动化面板，多账号、多推送渠道。**已归档**，仅作代码留存 | JavaScript | MIT |
 
 > 仓库数量不多，每一个都长期维护。代码、Issue 与发布记录全部公开。
