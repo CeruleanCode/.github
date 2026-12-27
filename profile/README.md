@@ -11,6 +11,7 @@
 | 项目 | 说明 | 技术栈 | 许可 |
 | --- | --- | --- | --- |
 | [**PiliPlus-Next**](https://github.com/CeruleanCode/PiliPlus-Next) | 哔哩哔哩第三方客户端。基于 [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) 的社区分支，新增「精选」竖向滑动推荐流，四端持续适配 | Flutter / Dart | GPL-3.0 |
+| [**Snap.Hutao.Remastered-Local**](https://github.com/CeruleanCode/Snap.Hutao.Remastered-Local) | 胡桃工具箱本地离线版：面向 Windows，移除对胡桃官方服务器的依赖，元数据内置，核心功能可离线使用 | C# / .NET | MIT |
 | [**dsh-notify**](https://github.com/CeruleanCode/dsh-notify) | DeepSeek Harness 通知插件：应用内 Toast、Windows 原生通知、macOS 通知中心，带通知日志与子代理静音 | JavaScript | MIT |
 | [**dsh-downloader**](https://github.com/CeruleanCode/dsh-downloader) | DeepSeek Harness 下载插件：境外自动走自带代理内核、境内直连，一条订阅即可，无需本机装 Clash | JavaScript | MIT |
 | [**dsh-backup**](https://github.com/CeruleanCode/dsh-backup) | DeepSeek Harness 备份与恢复插件：工作区、对话、附件、设置与记忆数据一键打包为 ZIP，恢复前预检，带零依赖救援控制台 | JavaScript | MIT |
